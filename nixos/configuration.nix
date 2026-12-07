@@ -22,6 +22,7 @@ in
   programs = {
     zsh.enable = true;
     nix-ld.enable = true;
+    ssh.startAgent = true;
   };
 
   environment.systemPackages = with pkgs; [
